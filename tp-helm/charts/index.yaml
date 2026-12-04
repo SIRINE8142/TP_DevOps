@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  mychart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-12-04T14:22:43.9463898+01:00"
+    description: A Helm chart for Kubernetes
+    digest: 78c09b9949a228c5c595ff6f9410718812465bb182b4c9cfc7117aa281eadcbe
+    name: mychart
+    type: application
+    urls:
+    - http://localhost:8080/charts/mychart-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-04T14:22:43.9458178+01:00"
